@@ -1,0 +1,42 @@
+[
+  {
+    "LocationId": 1,
+    "LocationAddress": "Esimerkkikatu 12"
+  },
+  {
+    "LocationId": 2,
+    "LocationAddress": "Mallikatu 50"
+  },
+  {
+    "LocationId": 3,
+    "LocationAddress": "Esimerkkikatu 14"
+  },
+  {
+    "LocationId": 4,
+    "LocationAddress": "Kauppakeskuskatu 1"
+  },
+  {
+    "LocationId": 5,
+    "LocationAddress": "Esimerkkitie 18"
+  },
+  {
+    "LocationId": 6,
+    "LocationAddress": "Mallitie 20"
+  },
+  {
+    "LocationId": 7,
+    "LocationAddress": "Koulukatu 16"
+  },
+  {
+    "LocationId": 8,
+    "LocationAddress": "Sairaalakatu 7"
+  },
+  {
+    "LocationId": 9,
+    "LocationAddress": "Teollisuuskatu 3"
+  },
+  {
+    "LocationId": 10,
+    "LocationAddress": "Puumajatie 4"
+  }
+]

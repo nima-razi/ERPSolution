@@ -1,0 +1,66 @@
+﻿@model IEnumerable<ERPSolution.ViewModels.ReportViewModel>
+
+@{
+    ViewData["Title"] = "Reports";
+}
+
+<h1 class="fw-bold">Reportlist</h1>
+<div class="row">
+    <div class="col-12 col-lg-6 mb-1 mb-lg-0">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">What does it show?</h5>
+                <p class="card-text">It shows ongoing issues filed by either customers or employees.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-lg-6 mb-2">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">How does it function?</h5>
+                <p class="card-text">For the sake of simplicity, the idea for the current version is that the user only sees what employees are reporting from the field. Search funtion is only here for visual appeal and doesn't work.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="btn-toolbar justify-content-between pb-2" role="toolbar" aria-label="Toolbar with button groups">
+    <div class="input-group">
+        <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search reports" aria-label="Search" />
+            <button class="btn text-light" type="submit" style="background-color:#1a1d38"><i class="bi bi-search"></i></button>
+        </form>
+    </div>
+</div>
+<div id="reportStatusError" class="alert alert-danger d-none" role="alert" aria-live="polite"></div>
+<div class="border rounded-3 overflow-auto">
+    <table class="table table-striped table-hover table-responsive">
+        <thead>
+            <tr>
+                <th scope="col">Report Id</th>
+                <th scope="col">Report Name</th>
+                <th scope="col">Report Description</th>
+                <th scope="col">Resolving</th>
+                <th scope="col">Location</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var report in Model)
+            {
+                <tr>
+                    <td>@report.ReportId</td>
+                    <td>@report.ReportName</td>
+                    <td>@report.ReportDescription</td>
+                    <td>
+                        <span class="badge bg-danger" data-report-id="@report.ReportId" data-report-status>Waiting</span>
+                    </td>
+                    <td>@report.LocationAddress</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+@section Scripts {
+    <script src="~/js/report-status.js" asp-append-version="true"></script>
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "EmployeeId": 1,
+    "EmployeeName": "Kalle Kivi",
+    "Presence": true,
+    "Salary": 2400
+  },
+  {
+    "EmployeeId": 2,
+    "EmployeeName": "Emma Lampi",
+    "Presence": true,
+    "Salary": 1800
+  },
+  {
+    "EmployeeId": 3,
+    "EmployeeName": "Olli Puu",
+    "Presence": true,
+    "Salary": 2100
+  },
+  {
+    "EmployeeId": 4,
+    "EmployeeName": "Hanna Vuori",
+    "Presence": true,
+    "Salary": 2100
+  },
+  {
+    "EmployeeId": 5,
+    "EmployeeName": "Pekka Pouta",
+    "Presence": false,
+    "Salary": 1800
+  },
+  {
+    "EmployeeId": 6,
+    "EmployeeName": "Liisa Laine",
+    "Presence": true,
+    "Salary": 2100
+  },
+  {
+    "EmployeeId": 7,
+    "EmployeeName": "Hannu Hanhi",
+    "Presence": true,
+    "Salary": 1800
+  },
+  {
+    "EmployeeId": 8,
+    "EmployeeName": "Kaisa Kallio",
+    "Presence": true,
+    "Salary": 1800
+  },
+  {
+    "EmployeeId": 9,
+    "EmployeeName": "Jari Järvi",
+    "Presence": true,
+    "Salary": 1800
+  },
+  {
+    "EmployeeId": 10,
+    "EmployeeName": "Sari Salo",
+    "Presence": true,
+    "Salary": 2100
+  },
+  {
+    "EmployeeId": 11,
+    "EmployeeName": "Iiro Salmi",
+    "Presence": true,
+    "Salary": 2100
+  },
+  {
+    "EmployeeId": 12,
+    "EmployeeName": "Leila Sammal",
+    "Presence": true,
+    "Salary": 1800
+  },
+  {
+    "EmployeeId": 13,
+    "EmployeeName": "Timo Tammela",
+    "Presence": true,
+    "Salary": 2100
+  },
+  {
+    "EmployeeId": 14,
+    "EmployeeName": "Katri Korpela",
+    "Presence": false,
+    "Salary": 1800
+  },
+  {
+    "EmployeeId": 15,
+    "EmployeeName": "Juha Mänty",
+    "Presence": true,
+    "Salary": 2100
+  },
+  {
+    "EmployeeId": 16,
+    "EmployeeName": "Sanna Siltanen",
+    "Presence": true,
+    "Salary": 1800
+  },
+  {
+    "EmployeeId": 17,
+    "EmployeeName": "Mikko Mäkinen",
+    "Presence": true,
+    "Salary": 2100
+  },
+  {
+    "EmployeeId": 18,
+    "EmployeeName": "Anni Aalto",
+    "Presence": true,
+    "Salary": 1800
+  },
+  {
+    "EmployeeId": 19,
+    "EmployeeName": "Janne Jokela",
+    "Presence": true,
+    "Salary": 2100
+  },
+  {
+    "EmployeeId": 20,
+    "EmployeeName": "Marja Puro",
+    "Presence": true,
+    "Salary": 2400
+  }
+]

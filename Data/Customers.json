@@ -1,0 +1,32 @@
+[
+  {
+    "CustomerId": 1,
+    "CustomerName": "Pohjolan Taloyhtiö",
+    "MonthlyPayment": 8300
+  },
+  {
+    "CustomerId": 2,
+    "CustomerName": "Kauppakeskus",
+    "MonthlyPayment": 11000
+  },
+  {
+    "CustomerId": 3,
+    "CustomerName": "Matti Meikäläinen",
+    "MonthlyPayment": 2500
+  },
+  {
+    "CustomerId": 4,
+    "CustomerName": "Eteläinen Kunta",
+    "MonthlyPayment": 17500
+  },
+  {
+    "CustomerId": 5,
+    "CustomerName": "Yhtiö Oy",
+    "MonthlyPayment": 5100
+  },
+  {
+    "CustomerId": 6,
+    "CustomerName": "Liisa Esimerkki",
+    "MonthlyPayment": 2500
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "ReportId": 1,
+    "ReportName": "Monthly Payment Report",
+    "ReportDescription": "This report shows the monthly payments of all customers.",
+    "Resolving": false,
+    "LocationId": null
+  },
+  {
+    "ReportId": 2,
+    "ReportName": "Customer Issues Report",
+    "ReportDescription": "This report shows the customers with issues at their locations.",
+    "Resolving": false,
+    "LocationId": 1
+  },
+  {
+    "ReportId": 3,
+    "ReportName": "Resolving Issues Report",
+    "ReportDescription": "This report shows the customers with resolving issues at their locations.",
+    "Resolving": true,
+    "LocationId": 3
+  },
+  {
+    "ReportId": 4,
+    "ReportName": "Customer Location Report",
+    "ReportDescription": "This report shows the locations of all customers.",
+    "Resolving": false,
+    "LocationId": null
+  },
+  {
+    "ReportId": 5,
+    "ReportName": "Customer Payment and Issues Report",
+    "ReportDescription": "This report shows the monthly payments and issues of all customers.",
+    "Resolving": true,
+    "LocationId": null
+  }
+]

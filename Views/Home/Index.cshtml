@@ -1,0 +1,160 @@
+﻿@model ERPSolution.ViewModels.HomeViewModel
+
+@{
+    ViewData["Title"] = "Home";
+    var onSiteCount = Model.Employees.Count(employee => employee.Presence);
+    var absentCount = Model.Employees.Count(employee => !employee.Presence);
+}
+
+<div class="row pb-3">
+    <div class="col-12 col-md-3 pb-lg-0 pb-1">
+        <div class="card text-light" style="background-color:#1a1d38">
+            <div class="card-header fw-bold">On-site workers</div>
+            <div class="card-body">
+                <h1 class="card-title text-center">@onSiteCount</h1>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-md-3 pb-lg-0 pb-1">
+        <div class="card text-light" style="background-color:#1a1d38">
+            <div class="card-header fw-bold">Absent workers</div>
+            <div class="card-body">
+                <h1 class="card-title text-center">@absentCount</h1>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-md-3 pb-lg-0 pb-1">
+        <div class="card text-light" style="background-color:#1a1d38">
+            <div class="card-header fw-bold">Waiting issues</div>
+            <div class="card-body">
+                <h1 id="issueReportCount" class="card-title text-center">@Model.IssueCount</h1>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-md-3 pb-lg-0 pb-1">
+        <div class="card text-light" style="background-color:#1a1d38">
+            <div class="card-header fw-bold">Resolving issues</div>
+            <div class="card-body">
+                <h1 id="resolvingIssueCount" class="card-title text-center">@Model.ResolvingIssueCount</h1>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-3 mb-2">
+    <h1 class="fw-bold">Tasklist</h1>
+    <div class="col-12 col-lg-6 mb-1 mb-lg-0">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">What does it show?</h5>
+                <p class="card-text">Tasklist revolves around Reports table and the data on it. It shows the employees that are assigned to an ongoing reported issue.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-lg-6">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">How does it function?</h5>
+                <p class="card-text">User clicks Add task button, which opens a modal form. The modal lets user choose the reported task and which employee to assign it for.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="btn-toolbar justify-content-between pb-2" role="toolbar" aria-label="Toolbar with button groups">
+    <button type="button" class="btn text-light" data-bs-toggle="modal" data-bs-target="#addTaskModal" style="background-color:#1a1d38"><i class="bi bi-plus"></i>Add task</button>
+    <div class="input-group">
+        <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search reports" aria-label="Search" />
+            <button class="btn text-light" type="submit" style="background-color:#1a1d38"><i class="bi bi-search"></i></button>
+        </form>
+    </div>
+</div>
+<div id="taskStorageError" class="alert alert-danger d-none" role="alert" aria-live="polite"></div>
+<div class="border rounded-3 overflow-auto mb-3">
+    <table class="table table-striped table-hover table-responsive">
+        <thead>
+            <tr>
+                <th scope="col">Employee Name</th>
+                <th scope="col">Report</th>
+                <th scope="col">Delete task</th>
+            </tr>
+        </thead>
+        <tbody id="taskTableBody">
+            <tr id="taskTableEmptyState">
+                <td colspan="3" class="text-center text-muted">Assign employees for reported issues.</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div id="reportCatalog" class="d-none" aria-hidden="true">
+    @foreach (var report in Model.Reports)
+    {
+        <span data-report-id="@report.ReportId" data-report-name="@report.ReportName" data-resolving="@report.Resolving.ToString().ToLowerInvariant()"></span>
+    }
+</div>
+
+<div class="row mt-3 mb-3">
+    <h1 class="fw-bold">Finances</h1>
+    <div class="col-12 col-lg-6 mb-1 mb-lg-0">
+        <div class="card">
+            <div class="card-body">
+                <p class="text-muted">Total employee salaries compared with total customer payments.</p>
+                <div style="position: relative; height: 360px;">
+                    <canvas id="financeChart" data-salary-expenses="@Model.CumulativeSalaryExpenses.LastOrDefault()" data-customer-payments="@Model.CumulativeCustomerPayments.LastOrDefault()" role="img" aria-label="Doughnut chart comparing salary expenses with customer payment income"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-lg-6">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">What does it show?</h5>
+                <p class="card-text mb-3">Finances shows the company's current expenses and income with a vusal doughnut chart.</p>
+
+                <h5 class="card-title">How does it function?</h5>
+                <p class="card-text">It fetches data from both employee and customer JSON files. For emplyees, it fetches their monthly salaries. For customers it fetches their monthly contract payments/invoices. </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="addTaskModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5" id="staticBackdropLabel">Add task to employee</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <form id="addTaskForm">
+                <div class="modal-body">
+                    <select id="taskReport" class="form-select mb-3" aria-label="Select report" required>
+                        <option value="" selected disabled>Select report</option>
+                        @foreach (var report in Model.Reports)
+                        {
+                            <option value="@report.ReportId">@report.ReportName</option>
+                        }
+                    </select>
+                    <select id="taskEmployee" class="form-select mb-3" aria-label="Select employee" required>
+                        <option value="" selected disabled>Select employee</option>
+                        @foreach (var employee in Model.Employees)
+                        {
+                            <option value="@employee.EmployeeId">@employee.EmployeeName</option>
+                        }
+                    </select>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                    <button type="submit" class="btn text-light" style="background-color:#1a1d38">Add</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="~/js/finance-chart.js" asp-append-version="true"></script>
+    <script src="~/js/task-table.js" asp-append-version="true"></script>
+}

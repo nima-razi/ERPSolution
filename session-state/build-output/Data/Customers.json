@@ -1,0 +1,32 @@
+[
+  {
+    "CustomerId": 1,
+    "CustomerName": "Pohjolan Taloyhtiö",
+    "LocationId": [ 1, 2, 3 ]
+  },
+  {
+    "CustomerId": 2,
+    "CustomerName": "Kauppakeskus",
+    "LocationId": [ 4 ]
+  },
+  {
+    "CustomerId": 3,
+    "CustomerName": "Matti Meikäläinen",
+    "LocationId": [ 5, 6 ]
+  },
+  {
+    "CustomerId": 4,
+    "CustomerName": "Eteläinen Kunta",
+    "LocationId": [ 7, 8 ]
+  },
+  {
+    "CustomerId": 5,
+    "CustomerName": "Yhtiö Oy",
+    "LocationId": [ 9 ]
+  },
+  {
+    "CustomerId": 6,
+    "CustomerName": "Liisa Esimerkki",
+    "LocationId": [ 10 ]
+  }
+]

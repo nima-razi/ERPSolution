@@ -1,0 +1,72 @@
+[
+  {
+    "LocationId": 1,
+    "CustomerId": 1,
+    "LocationAddress": "Esimerkkikatu 12",
+    "Issues": false,
+    "Resolving": false
+  },
+  {
+    "LocationId": 2,
+    "CustomerId": 1,
+    "LocationAddress": "Mallikatu 50",
+    "Issues": true,
+    "Resolving": true
+  },
+  {
+    "LocationId": 3,
+    "CustomerId": 1,
+    "LocationAddress": "Esimerkkikatu 14",
+    "Issues": false,
+    "Resolving": false
+  },
+  {
+    "LocationId": 4,
+    "CustomerId": 2,
+    "LocationAddress": "Kauppakeskuskatu 1",
+    "Issues": false,
+    "Resolving": false
+  },
+  {
+    "LocationId": 5,
+    "CustomerId": 3,
+    "LocationAddress": "Esimerkkitie 18",
+    "Issues": true,
+    "Resolving": true
+  },
+  {
+    "LocationId": 6,
+    "CustomerId": 3,
+    "LocationAddress": "Mallitie 20",
+    "Issues": true,
+    "Resolving": false
+  },
+  {
+    "LocationId": 7,
+    "CustomerId": 4,
+    "LocationAddress": "Koulukatu 16",
+    "Issues": false,
+    "Resolving": false
+  },
+  {
+    "LocationId": 8,
+    "CustomerId": 4,
+    "LocationAddress": "Sairaalakatu 7",
+    "Issues": false,
+    "Resolving": false
+  },
+  {
+    "LocationId": 9,
+    "CustomerId": 5,
+    "LocationAddress": "Teollisuuskatu 3",
+    "Issues": true,
+    "Resolving": true
+  },
+  {
+    "LocationId": 10,
+    "CustomerId": 6,
+    "LocationAddress": "Puumajatie 4",
+    "Issues": false,
+    "Resolving": false
+  }
+]

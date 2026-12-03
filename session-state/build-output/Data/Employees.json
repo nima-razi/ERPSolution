@@ -1,0 +1,102 @@
+[
+  {
+    "EmployeeId": 1,
+    "EmployeeName": "Kalle Kivi",
+    "Presence": true
+  },
+  {
+    "EmployeeId": 2,
+    "EmployeeName": "Emma Lampi",
+    "Presence": true
+  },
+  {
+    "EmployeeId": 3,
+    "EmployeeName": "Olli Puu",
+    "Presence": true
+  },
+  {
+    "EmployeeId": 4,
+    "EmployeeName": "Hanna Vuori",
+    "Presence": true
+  },
+  {
+    "EmployeeId": 5,
+    "EmployeeName": "Pekka Pouta",
+    "Presence": false
+  },
+  {
+    "EmployeeId": 6,
+    "EmployeeName": "Liisa Laine",
+    "Presence": true
+  },
+  {
+    "EmployeeId": 7,
+    "EmployeeName": "Hannu Hanhi",
+    "Presence": true
+  },
+  {
+    "EmployeeId": 8,
+    "EmployeeName": "Kaisa Kallio",
+    "Presence": true
+  },
+  {
+    "EmployeeId": 9,
+    "EmployeeName": "Jari Järvi",
+    "Presence": true
+  },
+  {
+    "EmployeeId": 10,
+    "EmployeeName": "Sari Salo",
+    "Presence": true
+  },
+  {
+    "EmployeeId": 11,
+    "EmployeeName": "Iiro Salmi",
+    "Presence": true
+  },
+  {
+    "EmployeeId": 12,
+    "EmployeeName": "Leila Sammal",
+    "Presence": true
+  },
+  {
+    "EmployeeId": 13,
+    "EmployeeName": "Timo Tammela",
+    "Presence": true
+  },
+  {
+    "EmployeeId": 14,
+    "EmployeeName": "Katri Korpela",
+    "Presence": false
+  },
+  {
+    "EmployeeId": 15,
+    "EmployeeName": "Juha Mänty",
+    "Presence": true
+  },
+  {
+    "EmployeeId": 16,
+    "EmployeeName": "Sanna Siltanen",
+    "Presence": true
+  },
+  {
+    "EmployeeId": 17,
+    "EmployeeName": "Mikko Mäkinen",
+    "Presence": true
+  },
+  {
+    "EmployeeId": 18,
+    "EmployeeName": "Anni Aalto",
+    "Presence": true
+  },
+  {
+    "EmployeeId": 19,
+    "EmployeeName": "Janne Jokela",
+    "Presence": true
+  },
+  {
+    "EmployeeId": 20,
+    "EmployeeName": "Marja Puro",
+    "Presence": true
+  }
+]
